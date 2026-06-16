@@ -1,0 +1,10 @@
+{
+  "name": "yassdonlod",
+  "version": "1.0.0",
+  "description": "Spotify Downloader by YASS",
+  "main": "yassDonlod.js",
+  "type": "module",
+  "scripts": {
+    "start": "node yassDonlod.js"
+  }
+}
